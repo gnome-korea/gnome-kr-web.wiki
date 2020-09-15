@@ -13,7 +13,7 @@ $ brew install hugo
 $ hugo new site gnome-kr-web
 $ cd gnome-kr-web
 $ git submodule add https://github.com/alex-shpak/hugo-book themes/book
-
+```
 
 ```
 $ git submodule update --recursive
