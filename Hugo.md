@@ -1,12 +1,17 @@
 ## Install Hugo on Linux
 
+### Install brew
 * https://brew.sh/
 ```
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 $ echo 'eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)' >> /home/joone/.profile
 $ eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
+```
+### Install hugo using brew command
+```
 $ brew install hugo
 ```
+
 ## new site
 
 ```
